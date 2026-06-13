@@ -1,0 +1,4 @@
+weasyprint
+reportlab
+python-pptx
+jinja2

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "title": "SEO Audit — example.com",
+    "subject": "example.com",
+    "date": "2026-06-06",
+    "workflow_type": "SEO Audit"
+  },
+  "executive_summary": "example.com was reviewed for technical SEO health and content coverage. The site has solid fundamentals but is missing meta descriptions on key pages and has not published new content in over six months. The single highest-impact fix is adding meta descriptions to the top 5 landing pages.",
+  "findings_sections": [
+    {
+      "type": "technical",
+      "heading": "Technical SEO",
+      "items": [
+        {
+          "id": "f001",
+          "title": "Missing meta descriptions",
+          "text": "3 of the top 5 landing pages have no meta description tag, which can reduce click-through rate from search results.",
+          "severity": "high",
+          "confidence": "high"
+        },
+        {
+          "id": "f002",
+          "title": "Page load speed",
+          "text": "Homepage load time was measured at 3.8 seconds on mobile, above the recommended 2.5 second threshold.",
+          "severity": "medium",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "type": "content",
+      "heading": "Content",
+      "items": [
+        {
+          "id": "f003",
+          "title": "Stale blog",
+          "text": "The most recent blog post is dated over six months ago, which may signal reduced site activity to search engines.",
+          "severity": "medium",
+          "confidence": "high"
+        }
+      ]
+    }
+  ],
+  "comparator_summary": [],
+  "data_tables": [
+    {
+      "title": "Top landing pages",
+      "columns": ["Page", "Meta description present", "Load time (s)"],
+      "rows": [
+        ["/", "No", "3.8"],
+        ["/products", "Yes", "2.1"],
+        ["/about", "No", "1.9"]
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "text": "Write unique meta descriptions for the 3 landing pages currently missing them, prioritizing the homepage.",
+      "addresses": ["f001"],
+      "priority": "high"
+    },
+    {
+      "text": "Investigate homepage load time — compress hero images and defer non-critical scripts to bring it under 2.5s.",
+      "addresses": ["f002"],
+      "priority": "medium"
+    },
+    {
+      "text": "Resume regular blog publishing, even at a reduced cadence, to signal active maintenance to search engines.",
+      "addresses": ["f003"],
+      "priority": "medium"
+    }
+  ],
+  "known_limitations": "Competitor data was not collected for this run. Page load times were measured once and may vary."
+}

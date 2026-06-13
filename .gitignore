@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+output/html/*.html
+output/pdf/*.pdf
+output/pptx/*.pptx
+!output/html/.gitkeep
+!output/pdf/.gitkeep
+!output/pptx/.gitkeep
+data/research-output.json
+data/report-content.json
+output/job-spec.md
